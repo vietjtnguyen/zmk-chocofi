@@ -202,7 +202,7 @@
     };
     combo_enter {
       timeout-ms = <50>;
-      key-positions = <19 39>;
+      key-positions = <19 20 39>;
       bindings = <&kp ENTER>;
     };
     combo_shift_enter {
