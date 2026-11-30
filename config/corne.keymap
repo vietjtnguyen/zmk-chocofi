@@ -114,43 +114,43 @@
     compatible = "zmk,combos";
 
     combo_left {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <18 40>;
       bindings = <&kp LEFT>;
     };
     combo_down {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <19 40>;
       bindings = <&kp DOWN>;
     };
     combo_up {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <20 40>;
       bindings = <&kp UP>;
     };
     combo_right {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <21 40>;
       bindings = <&kp RIGHT>;
     };
 
     combo_num_1 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <1 14>;
       bindings = <&kp NUM_1>;
     };
     combo_num_2 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <2 15>;
       bindings = <&kp NUM_2>;
     };
     combo_num_3 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <3 16>;
       bindings = <&kp NUM_3>;
     };
     combo_num_4 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <4 17>;
       bindings = <&kp NUM_4>;
     };
@@ -166,25 +166,25 @@
       bindings = <&kp NUM_6>;
     };
     combo_num_7 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <7 18>;
       layers = <0>;
       bindings = <&kp NUM_7>;
     };
     combo_num_8 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <8 19>;
       layers = <0>;
       bindings = <&kp NUM_8>;
     };
     combo_num_9 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <9 20>;
       layers = <0>;
       bindings = <&kp NUM_9>;
     };
     combo_num_0 {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <10 21>;
       layers = <0>;
       bindings = <&kp NUM_0>;
@@ -201,7 +201,7 @@
       bindings = <&kp TAB>;
     };
     combo_enter {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <19 20 39>;
       bindings = <&kp ENTER>;
     };
@@ -270,71 +270,71 @@
     };
 
     combo_lparen {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <2 3>;
       bindings = <&kp LEFT_PARENTHESIS>;
     };
     combo_rparen {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <3 4>;
       bindings = <&kp RIGHT_PARENTHESIS>;
     };
 
     combo_lbracket {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <26 27>;
       bindings = <&kp LEFT_BRACKET>;
     };
     combo_rbracket {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <27 28>;
       bindings = <&kp RIGHT_BRACKET>;
     };
 
     combo_lbrace {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <2 16>;
       bindings = <&kp LEFT_BRACE>;
     };
     combo_rbrace {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <4 14>;
       bindings = <&kp RIGHT_BRACE>;
     };
 
     combo_langle {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <7 21>;
       layers = <0>;
       bindings = <&kp LESS_THAN>;
     };
     combo_rangle {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <9 19>;
       layers = <0>;
       bindings = <&kp GREATER_THAN>;
     };
 
     combo_alt_left {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <19 20 30>;
       layers = <0>;
       bindings = <&kp LA(LEFT_ARROW)>;
     };
     combo_alt_down {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <18 19 32>;
       layers = <0>;
       bindings = <&kp LA(DOWN_ARROW)>;
     };
     combo_alt_up {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <19 20 33>;
       layers = <0>;
       bindings = <&kp LA(UP_ARROW)>;
     };
     combo_alt_right {
-      timeout-ms = <50>;
+      timeout-ms = <100>;
       key-positions = <20 21 31>;
       layers = <0>;
       bindings = <&kp LA(RIGHT_ARROW)>;
